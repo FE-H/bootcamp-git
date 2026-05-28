@@ -1,3 +1,3 @@
-# Bootcamp Git Project
+# Bootcamp DevOps - Repositori Latihan
 Sesi Git 1Belajar git workflow lokal.
 ## Tarikh
